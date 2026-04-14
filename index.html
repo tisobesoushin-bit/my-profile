@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>山田 太郎 — 総合診療科医</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-bg: #ffffff;
+      --color-text-primary: #1a1a1a;
+      --color-text-secondary: #6b6b6b;
+      --color-text-tertiary: #aaaaaa;
+      --color-border: #e5e5e5;
+      --color-border-strong: #cccccc;
+      --font-sans: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Meiryo', sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-bg);
+      color: var(--color-text-primary);
+      line-height: 1.7;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 0.5px solid var(--color-border);
+      margin-bottom: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .hero-left .sub {
+      font-size: 12px;
+      color: var(--color-text-tertiary);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .hero-left h1 {
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tag {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 20px;
+      border: 0.5px solid var(--color-border-strong);
+      color: var(--color-text-secondary);
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #2C2C2A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 500;
+      color: #F1EFE8;
+    }
+
+    /* Section label */
+    .label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-tertiary);
+      margin-bottom: 1rem;
+    }
+
+    /* Philosophy */
+    .philosophy { margin-bottom: 2.5rem; }
+    .philosophy-quote {
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      border-left: 2px solid var(--color-text-primary);
+      padding-left: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .philosophy-body {
+      font-size: 15px;
+      color: var(--color-text-secondary);
+      line-height: 1.9;
+    }
+
+    /* Pillars */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--color-border);
+      border: 0.5px solid var(--color-border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 2.5rem;
+    }
+    .pillar { background: #fff; padding: 1.25rem 1rem; }
+    .pillar-num {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--color-text-tertiary);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .pillar h3 { font-size: 14px; font-weight: 500; margin-bottom: 6px; }
+    .pillar p { font-size: 12px; color: var(--color-text-secondary); line-height: 1.6; }
+
+    /* Message */
+    .message { margin-bottom: 2.5rem; }
+    .message-text { font-size: 15px; line-height: 2; }
+    .message-text em { font-style: normal; font-weight: 500; }
+
+    /* Divider */
+    .divider { height: 0.5px; background: var(--color-border); margin: 2rem 0; }
+
+    /* Spec rows */
+    .spec-row {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 10px 0;
+      border-bottom: 0.5px solid var(--color-border);
+    }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-key { font-size: 12px; color: var(--color-text-tertiary); width: 90px; flex-shrink: 0; }
+    .spec-val { font-size: 14px; }
+
+    @media (max-width: 480px) {
+      .pillars { grid-template-columns: 1fr; }
+      .hero { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="hero">
+      <div class="hero-left">
+        <div class="sub">General Practitioner / Preventive Medicine</div>
+        <h1>山田 太郎</h1>
+        <div class="tags">
+          <span class="tag">総合診療科</span>
+          <span class="tag">予防医療</span>
+          <span class="tag">家庭医学</span>
+        </div>
+      </div>
+      <div class="avatar">山</div>
+    </div>
+
+    <div class="philosophy">
+      <div class="label">Philosophy</div>
+      <div class="philosophy-quote">「治す医療」ではなく、<br>「防ぐ医療」を。</div>
+      <div class="philosophy-body">
+        医療の本来の姿は、病気になってから対処することではなく、その人が病気にならないよう支えることだと考えています。総合診療医として、どんな症状にも偏見なく向き合いながら、一人ひとりの生活習慣・環境・価値観を丁寧に理解し、長期的な健康をともに設計する。それが私の診療の核心です。
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-num">01</div>
+        <h3>全人的な診察</h3>
+        <p>臓器や疾患だけでなく、生活・心理・社会背景を含めて診る</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">02</div>
+        <h3>予防の徹底</h3>
+        <p>病気になる前の介入を重視。早期発見・生活改善指導に注力</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">03</div>
+        <h3>継続的なケア</h3>
+        <p>一度きりでなく、長く寄り添える「かかりつけ医」を目指す</p>
+      </div>
+    </div>
+
+    <div class="message">
+      <div class="label">Message</div>
+      <div class="message-text">
+        「どこに行けばいいかわからない」「なんとなく不調が続く」—そんなときこそ、気軽に来ていただける場所でありたいと思っています。<br><br>
+        正解を押しつけるのではなく、<em>あなたの生活に合った選択肢</em>を一緒に考える。そういう診療を大切にしています。
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div>
+      <div class="label">Profile</div>
+      <div class="spec-row"><span class="spec-key">勤務先</span><span class="spec-val">〇〇クリニック（愛知県豊田市）</span></div>
+      <div class="spec-row"><span class="spec-key">専門</span><span class="spec-val">総合診療科・予防医療外来</span></div>
+      <div class="spec-row"><span class="spec-key">資格</span><span class="spec-val">医師免許 / 日本プライマリ・ケア連合学会認定医</span></div>
+      <div class="spec-row"><span class="spec-key">診療時間</span><span class="spec-val">月〜土 9:00〜18:00（水・日休診）</span></div>
+      <div class="spec-row"><span class="spec-key">連絡先</span><span class="spec-val">0565-XX-XXXX</span></div>
+    </div>
+
+  </div>
+</body>
+</html>
